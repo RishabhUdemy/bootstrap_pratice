@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>Accordion Bootstrap</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row mt-3 align-item-center justify-content-center">
+        <div class="col-md-6">
+          <div class="accordion" id="season1">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="episode01">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#episode-1-body"
+                  aria-expanded="true"
+                  aria-controls="episode-1-body"
+                >
+                  Episode01
+                </button>
+              </h2>
+              <div
+                id="episode-1-body"
+                class="accordion-collapse collapse"
+                aria-labelledby="episode01"
+              >
+                <div class="accordion-body">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea
+                  assumenda reiciendis perferendis veritatis doloremque ipsam
+                  nostrum iure. Est ullam beatae excepturi esse perspiciatis
+                  repellat quam sunt deleniti et. Porro, aperiam?
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="episode2">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#episode-2-body"
+                  aria-expanded="true"
+                  aria-controls="episode-2-body"
+                >
+                  Episode02
+                </button>
+              </h2>
+              <div
+                id="episode-2-body"
+                class="accordion-collapse collapse"
+                aria-labelledby="episode2"
+              >
+                <div class="accordion-body">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea
+                  labore dolores id voluptates dicta velit eos quae eaque ab,
+                  minus beatae nihil dolorum voluptatem et totam accusamus
+                  provident? Vitae, sed?
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
