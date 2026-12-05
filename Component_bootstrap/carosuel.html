@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carosuel</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-12">
+          <div class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="../img/carousel-test1.avif" alt="hero img" />
+              </div>
+              <div class="carousel-item">
+                <img src="../img/carousel-test.avif" alt="hero img" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-12 mt-3 mb-3">
+          <h2>Carousel Control</h2>
+          <div
+            id="carousel-slide"
+            class="carousel slide"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="../img/carousel-test.avif" alt="" />
+              </div>
+              <div class="carousel-item">
+                <img src="../img/carousel-test1.avif" alt="" />
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="carousel-control-prev"
+              data-bs-target="#carousel-slide"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carousel-slide"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="col-md-12 mt-3 mb-3">
+          <h3>Carousel Indicator</h3>
+          <div
+            class="carousel slide"
+            id="carousel-slide-indicator"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                class="active"
+                data-bs-target="#carousel-slide-indicator"
+                data-bs-slide-to="0"
+                aria-current="true"
+                aria-label="slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carousel-slide-indicator"
+                data-bs-slide-to="1"
+                aria-current="true"
+                aria-label="slide 2"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="../img/carousel-test1.avif" alt="" />
+              </div>
+              <div class="carousel-item">
+                <img src="../img/carousel-test.avif" alt="" />
+              </div>
+            </div>
+            <button
+              type="button"
+              class="carousel-control-prev"
+              data-bs-target="#carousel-slide-indicator"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previousss</span>
+            </button>
+
+            <button
+              type="button"
+              class="carousel-control-next"
+              data-bs-target="#carousel-slide-indicator"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
