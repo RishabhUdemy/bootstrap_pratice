@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dropdown Center Up</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      button {
+        margin-top: 135px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container mt-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="btn-group dropdown-center">
+            <button
+              type="button"
+              class="btn btn-success dropdown-toggle dropdown-toggle-center"
+              data-bs-toggle="dropdown"
+              id="dropdown-center-btn"
+              aria-expanded="false"
+            >
+              Dropdown Center
+            </button>
+
+            <ul class="dropdown-menu" aria-labelledby="#dropdown-center-btn">
+              <li><a href="#" class="dropdown-item">One</a></li>
+              <li><a href="#" class="dropdown-item">Two</a></li>
+              <li><a href="#" class="dropdown-item">Three</a></li>
+            </ul>
+          </div>
+
+          <div class="btn-group dropup">
+            <button
+              type="button"
+              class="btn btn-success dropdown-toggle"
+              data-bs-toggle="dropdown"
+              id="dropdown-center-btn"
+              aria-expanded="false"
+            >
+              Dropdown Up
+            </button>
+
+            <ul class="dropdown-menu" aria-labelledby="#dropdown-center-btn">
+              <li><a href="#" class="dropdown-item">One</a></li>
+              <li><a href="#" class="dropdown-item">Two</a></li>
+              <li><a href="#" class="dropdown-item">Three</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
